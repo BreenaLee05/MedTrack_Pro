@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">34475699 Breena_Lee - A1 MedTrack App</string>
+<!--    <string name="title_activity_login_screen">LoginScreen</string>-->
+<!--    <string name="title_activity_home_screen">HomeScreen</string>-->
+<!--    <string name="title_activity_add_medication">AddMedication</string>-->
+<!--    <string name="title_activity_symptoms">Symptoms</string>-->
+<!--    <string name="title_activity_sign_up_screen">SignUpScreen</string>-->
+    <!-- References: Week 7 Lab: Week7_genai   -->
+    <string name="prompt_placeholder"></string>
+    <string name="results_placeholder">(Results will appear here)</string>
+</resources>

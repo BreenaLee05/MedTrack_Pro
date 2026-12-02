@@ -1,0 +1,21 @@
+﻿PatientID,MedicationName,Dosage,Frequency,ScheduledTime,MedicationType,Notes
+P1001,Metformin,500mg,Twice daily,08:00,Tablet,Take with food
+P1001,Lisinopril,10mg,Once daily,09:00,Tablet,Monitor blood pressure
+P1001,Aspirin,100mg,Once daily,20:00,Tablet,Take after dinner
+P1003,Amoxicillin,500mg,Three times daily,08:00,Capsule,Finish full course
+P1003,Ibuprofen,200mg,As needed,12:00,Tablet,Take after meals
+P1004,Paracetamol,500mg,Every 6 hours,06:00,Tablet,Do not exceed 4g daily
+P1004,Omeprazole,20mg,Once daily,07:00,Capsule,Before breakfast
+P1005,Amlodipine,5mg,Once daily,09:00,Tablet,Check blood pressure regularly
+P1005,Aspirin,100mg,Once daily,08:00,Tablet,Take with water
+P1006,Insulin,10 units,Before meals,07:30,Injection,Refrigerate properly
+P1006,Metformin,500mg,Twice daily,19:00,Tablet,Take with food
+P1007,Salbutamol,2 puffs,As needed,00:00,Inhaler,Use during asthma attack
+P1007,Prednisone,10mg,Once daily,08:00,Tablet,Take with food
+P1008,Levothyroxine,50mcg,Once daily,06:00,Tablet,Take on empty stomach
+P1008,Calcium,500mg,Once daily,12:00,Tablet,After lunch
+P1009,Warfarin,5mg,Once daily,18:00,Tablet,Regular blood test required
+P1009,Vitamin K,100mcg,Once daily,08:00,Tablet,Maintain consistent intake
+P1009,Atorvastatin,10mg,Once daily,21:00,Tablet,Take at night
+P1010,Sertraline,50mg,Once daily,09:00,Tablet,Take in the morning
+P1010,Melatonin,3mg,Once daily,22:00,Tablet,Before sleep
